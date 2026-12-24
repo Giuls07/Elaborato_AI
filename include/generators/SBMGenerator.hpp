@@ -1,8 +1,24 @@
-//
-// Created by giuli on 23/12/2026.
-//
+// Idea del generatore: rete modulare suddivisa in comunità.
+// Si creano n nodi e si distribuiscono in numCommunities comunità.
+// Ogni coppia di nodi viene collegata con una probabilità che dipende dalle comunità di appartenenza:
+// pIn se i nodi appartengono alla stessa comunità,
+// pOut se appartengono a comunità differenti.
+#ifndef SBMGEN_HPP
+#define SBMGEN_HPP
 
-#ifndef ELABORATO_AI_SBMGENERATOR_HPP
-#define ELABORATO_AI_SBMGENERATOR_HPP
+#include "GraphGenerators.hpp"
 
-#endif //ELABORATO_AI_SBMGENERATOR_HPP
+class SBMGen : public GraphGenerators {
+private:
+    int n;
+    int numCommunities;
+    double pIn;
+    double pOut;
+
+public:
+    SBMGen(int n, int numCommunities, double pIn, double pOut);
+
+    std::unique_ptr<Graph> generate(std::mt19937_64& rng) const override;
+};
+
+#endif

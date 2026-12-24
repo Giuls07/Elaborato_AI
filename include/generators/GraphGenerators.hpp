@@ -1,4 +1,4 @@
-//L'obiettivo di questa classe stratta è generare oggetti compatibili con Graph.
+//L'obiettivo di questa classe astratta è generare oggetti compatibili con Graph.
 #ifndef GRAPHGENERATORS_HPP
 #define GRAPHGENERATORS_HPP
 
