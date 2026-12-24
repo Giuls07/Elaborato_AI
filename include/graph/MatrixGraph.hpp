@@ -1,3 +1,4 @@
+//Rappresentazione del grafo tramite matrici di adiacenza.
 #ifndef MATRIXGRAPH_HPP
 #define MATRIXGRAPH_HPP
 
