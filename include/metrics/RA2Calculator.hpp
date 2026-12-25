@@ -1,8 +1,12 @@
-//
-// Created by giuli on 23/12/2026.
-//
+//Calcolo dei punteggi RA2.
+#ifndef RA2CALCULATOR_HPP
+#define RA2CALCULATOR_HPP
 
-#ifndef ELABORATO_AI_RA2CALCULATOR_HPP
-#define ELABORATO_AI_RA2CALCULATOR_HPP
+#include "NodeScorer.hpp"
 
-#endif //ELABORATO_AI_RA2CALCULATOR_HPP
+class RA2Calculator : public NodeScorer {
+public:
+    std::vector<double> scores(const Graph& graph) const override;
+};
+
+#endif

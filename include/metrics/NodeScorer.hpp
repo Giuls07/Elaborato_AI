@@ -1,8 +1,19 @@
-//
-// Created by giuli on 23/12/2026.
-//
+//Interfaccia comune per le metriche.
+//ScoreBasedAttack conterrà uno smart pointer a NodeScorer. La strategia di attacco potrà usare indifferentemente RA2 o NBC.
+#ifndef NODESCORER_HPP
+#define NODESCORER_HPP
 
-#ifndef ELABORATO_AI_NODESCORER_HPP
-#define ELABORATO_AI_NODESCORER_HPP
+#include "graph/Graph.hpp"
 
-#endif //ELABORATO_AI_NODESCORER_HPP
+#include <vector>
+
+class NodeScorer {
+public:
+    virtual ~NodeScorer() = default;
+    //Il metodo restituisce un vettore contenente i punteggi dei nodi.
+    //Si passa il grafo come riferimento costante poiché in questa parte non sono previste modifiche.
+    //Il vettore restituito da scores() deve avere come dimensione graph.numNodes().
+    virtual std::vector<double> scores(const Graph& graph) const = 0;
+};
+
+#endif

@@ -1,8 +1,12 @@
-//
-// Created by giuli on 23/12/2026.
-//
+//Calcolo dei punteggi NBC.
+#ifndef NBCCALCULATOR_HPP
+#define NBCCALCULATOR_HPP
 
-#ifndef ELABORATO_AI_NBCCALCULATOR_HPP
-#define ELABORATO_AI_NBCCALCULATOR_HPP
+#include "NodeScorer.hpp"
 
-#endif //ELABORATO_AI_NBCCALCULATOR_HPP
+class NBCCalculator : public NodeScorer {
+public:
+    std::vector<double> scores(const Graph& graph) const override;
+};
+
+#endif

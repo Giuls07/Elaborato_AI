@@ -1,8 +1,7 @@
 // Idea del generatore: rete modulare suddivisa in comunità.
 // Si creano n nodi e si distribuiscono in numCommunities comunità.
 // Ogni coppia di nodi viene collegata con una probabilità che dipende dalle comunità di appartenenza:
-// pIn se i nodi appartengono alla stessa comunità,
-// pOut se appartengono a comunità differenti.
+// pIn se i nodi appartengono alla stessa comunità, pOut se appartengono a comunità differenti.
 #ifndef SBMGEN_HPP
 #define SBMGEN_HPP
 
